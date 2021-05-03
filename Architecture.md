@@ -20,6 +20,7 @@ Besides the Model/View/Controller folders, you will find:
 ### Authentication
 Authentication is using default Microsoft.AspNetCore.Identity provider.
 All logic/UI for Authentication is located in the Identity Area:
+
 ![Authentication is managed in the Identity Area](https://malparty.fr/keywords/authentication-area.png)
 
 
