@@ -21,3 +21,15 @@ services.AddIdentity<UserEntity, IdentityRole>(options =>
     options.Password.RequireUppercase = true;
 })
 ```
+
+### Email confirmation
+
+To make "testing" simpler, I decided to NOT force email confirmation in order to start using the features. 
+Though I would recommend this option for a real-life project. 
+
+The project still handle Emails in a proper way. 
+I use [Send Grid](https://sendgrid.com/) API to provide a clean and secure way to send emails. 
+I have also configured the service so that I can be mapped to my domain name (malparty.fr) in order to send emails from a trusted domain.
+This way, the chances to get the confirmation email into the user Junk box are very low.
+
+Email confirmation is handled in this folder: `./KeywordsApp/Areas/Identity/Services/`.
