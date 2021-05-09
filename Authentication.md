@@ -39,3 +39,10 @@ Email confirmation is handled in this folder: `./KeywordsApp/Areas/Identity/Serv
 - Rename the table to be Users table, matching db naming conventions
 - Add Lastname, firstname (and updating Sign up and profile views)
 - Add FK to the CsvFiles entity
+
+### Enable 2x factor authentication via QRCode
+
+The Identity package include everything needed to perform a 2 factor authentication.
+By default, the user needs to manually copy a long key into its smartphone app. This process has a bad user experience. 
+For that reason, I went the next step by including a QRCode, so that registering an authenticator application from a smartphone is a seamless experience.   
+![2 factor authentication via QR Code](https://malparty.fr/keywords/2factorAuth.png)
