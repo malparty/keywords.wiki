@@ -33,3 +33,9 @@ I have also configured the service so that I can be mapped to my domain name (ma
 This way, the chances to get the confirmation email into the user Junk box are very low.
 
 Email confirmation is handled in this folder: `./KeywordsApp/Areas/Identity/Services/`.
+
+### Update AspNetIdentityUser table
+
+- Rename the table to be Users table, matching db naming conventions
+- Add Lastname, firstname (and updating Sign up and profile views)
+- Add FK to the CsvFiles entity
