@@ -46,3 +46,20 @@ The Identity package include everything needed to perform a 2 factor authenticat
 By default, the user needs to manually copy a long key into its smartphone app. This process has a bad user experience. 
 For that reason, I went the next step by including a QRCode, so that registering an authenticator application from a smartphone is a seamless experience.   
 ![2 factor authentication via QR Code](https://malparty.fr/keywords/2factorAuth.png)
+
+### GDPR compliant Personal Data management
+
+As I added Lastname and Firstname to the UserEntity model, such personal data will be stored in DB.
+It is then important to enable the user to have this data included with its right to demand for what personal data does the application hold on him.
+
+This is well integrated in .net core framework, so I just had to add a `[PersonalData]` tag on each concerned field.
+
+```csharp
+[PersonalData]
+public string FirstName { get; set; }
+
+[PersonalData]
+public string LastName { get; set; }
+```
+
+![Screen of personal data management in the application](https://malparty.fr/keywords/personaldata.png) 
