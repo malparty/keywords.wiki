@@ -1,0 +1,23 @@
+# Overview
+
+Authentication is managed by Asp.net Core built-in "[Identity](https://docs.microsoft.com/en-us/aspnet/core/security/authentication/?view=aspnetcore-5.0)" package. 
+
+For that reason, everything is in a different project Areas (./KeywordsApp/Areas/Identity).
+The views are scaffolded, so we are using "[Razor pages](https://docs.microsoft.com/en-us/aspnet/core/razor-pages/?view=aspnetcore-5.0&tabs=visual-studio)" instead of "[core mvc](https://docs.microsoft.com/en-us/aspnet/core/mvc/overview?view=aspnetcore-5.0)" (which is used by the rest of the app).
+
+# Edit performed
+
+
+### Password requirements 
+
+To register in the app, you need to provide a complex password that include digit as well as both lower and upper case letters. 
+
+This is configured in `./KeywordApps/Startup.cs` file:
+
+```csharp
+services.AddIdentity<UserEntity, IdentityRole>(options =>
+{
+    options.Password.RequireDigit = true;
+    options.Password.RequireUppercase = true;
+})
+```
