@@ -17,7 +17,7 @@ Besides the Model/View/Controller folders, you will find:
 * **wwwroot**: Where the css/js/... libs are located
 * **Areas**: Areas are only used by [Authentication](https://github.com/malparty/keywords/wiki/Authentication)
 
-## Test project
+## Test project (./KeywordsApp.Tests/)
 Running unit tests with X-Unit framework.
 Tests are organized into main-classes (covering 1 class to be tested). 
 Inside each of these main classes, we encapsulate sub-classes to regroup all tests for 1 given method.
