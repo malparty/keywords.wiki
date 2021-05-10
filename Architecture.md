@@ -23,9 +23,10 @@ Tests are organized into main-classes (covering 1 class to be tested).
 Inside each of these main classes, we encapsulate sub-classes to regroup all tests for 1 given method.
 
 ```csharp
-class ClassLevelTest{
-    class MethodLevelTest{
+class ClassLevelTests{
+    class MethodLevelTests{
         [Fact] / [Theory]
+        public void MethodName1_Label(){
         [...]
     }
 }
