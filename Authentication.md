@@ -24,7 +24,7 @@ services.AddIdentity<UserEntity, IdentityRole>(options =>
 
 ### Email confirmation
 
-To make "testing" simpler, I decided to NOT force email confirmation in order to start using the features. 
+To make "testing" simpler, I decided to NOT force email confirmation to facilitate your assessment. 
 Though I would recommend this option for a real-life project. 
 
 The project still handle Emails in a proper way. 
