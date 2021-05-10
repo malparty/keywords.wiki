@@ -12,10 +12,13 @@ Besides, you can also find:
 
 We follow Asp.net core MVC project standards.
 Besides the Model/View/Controller folders, you will find:
-* **Data**: Containing our Entity Framework Context and its configurations.
-* **Migrations**: Containing the scripts to update the database
-* **wwwroot**: Where the css/js/... libs are located
 * **Areas**: Areas are only used by [Authentication](https://github.com/malparty/keywords/wiki/Authentication)
+* **ClientApp**: where custom css/js are being codded. Webpack is setup only in this folder
+* **Data**: Containing our Entity Framework Context and its configurations
+* **HostedService**: Contain our background worker to parse pending keywords
+* **Hubs**: Contain our SignalR hub and its interface
+* **Migrations**: Containing the scripts to update the database
+* **wwwroot**: Where the css/js/... `libs` are located as well as the `dist` output folder from Webpack
 
 ## Test project (./KeywordsApp.Tests/)
 Running unit tests with X-Unit framework.
