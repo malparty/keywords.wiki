@@ -20,5 +20,7 @@ To enable parsing more keywords, I explored different approaches:
 # Not a perfect solution
 
 Later in the project, I realized that AdWords are not shown to HttpClient requests. 
+
 **Google knows my app is not an human.** 
+
 You can find more explorations in the [Improvements page](https://github.com/malparty/keywords/wiki/Improvements) of this wiki. 
