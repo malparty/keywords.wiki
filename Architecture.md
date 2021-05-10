@@ -32,6 +32,12 @@ class ClassLevelTests{
 }
 ```
 
+At the moment, tests cover 2 main classes:
+- UploadFormViewModel, containing CSV File validation rules as well as parsing
+- KeywordParserModel, containing Google results HTM parsing & validation rules
+
+The overall execution time is around 150ms for 35 tests.
+
 ## GitHub Action workflow
 
 * **Test**: Run unit tests on any Push.
