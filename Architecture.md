@@ -6,7 +6,7 @@ Besides, you can also find:
 * GitHub Action workflow `./.github/workflows/`
 * Some config scripts (Docker compose, .editorconfig, build and dev scripts)
 
-![Solution file explorer](https://malparty.fr/keywords/projects-overview.png)
+![Solution file explorer](https://malparty.fr/keywords/projects_overview.png)
 
 ## Web app (./KeywordsApp/)
 
